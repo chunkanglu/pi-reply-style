@@ -1,0 +1,29 @@
+{
+  "name": "pi-reply-style",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compact, automatic reply-style guidance for Pi.",
+  "keywords": [
+    "pi-package"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.mjs",
+    "test:pi": "node --experimental-strip-types --test test/pi.integration.mjs",
+    "policy:size": "node scripts/policy-size.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.3.0 <2"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ],
+    "skills": [
+      "./skills/reply-style"
+    ]
+  }
+}
